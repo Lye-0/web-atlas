@@ -414,3 +414,9 @@ Dashboardの設定値と手順は[配信設定の技術文書](docs/technical/de
 - [Architecture Map](docs/technical/architecture-map.md)
 - [静的Webサイトと独自Node scriptの対応](docs/technical/tab10-static-site-review-20260919.md)
 - [配信設定](docs/technical/deployment.md)
+
+## ライセンス
+
+本リポジトリで作成したソースコードは **MIT License** で公開しています。全文は [LICENSE](LICENSE) を参照してください。
+
+依存ライブラリ・同梱する第三者コード・外部ツールには、それぞれのライセンスが適用されます。
